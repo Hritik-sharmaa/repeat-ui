@@ -16,6 +16,7 @@ export const FIT: Record<string, { scale?: number; live?: false }> = {
   grid: { scale: 0.38 },
   image: { scale: 0.55 },
   sticker: { scale: 0.8 },
+  loader: { scale: 0.55 },
   commons: { scale: 0.7 },
   cursor: { live: false },
 };

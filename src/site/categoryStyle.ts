@@ -4,6 +4,7 @@ import {
   GalleryHorizontal,
   ImageIcon,
   LayoutGrid,
+  LoaderCircle,
   MousePointer2,
   MousePointerClick,
   SquareUser,
@@ -22,7 +23,8 @@ const STYLES: Record<string, { icon: LucideIcon; tint: string; blurb: string }> 
   grid: { icon: LayoutGrid, tint: "#f59e0b", blurb: "Bento and masonry layouts, ready to fill." },
   cursor: { icon: MousePointer2, tint: "#ec4899", blurb: "Custom cursors that follow with style." },
   image: { icon: ImageIcon, tint: "#84cc16", blurb: "Photos turned into dither, ASCII and other textures." },
-  sticker: { icon: Sticker, tint: "#f43f5e", blurb: "Die-cut, holographic and name-tag stickers to slap anywhere." },
+  sticker: { icon: Sticker, tint: "#f43f5e", blurb: "Die-cut, holographic and label stickers to slap anywhere." },
+  loader: { icon: LoaderCircle, tint: "#6366f1", blurb: "Loaders worth waiting for, with or without real progress." },
   commons: { icon: Boxes, tint: "#14b8a6", blurb: "Everyday pieces: search, upload, accordion." },
 };
 
